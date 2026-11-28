@@ -16,7 +16,7 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^1.11.1",
-    "ai": "^5.0.19"
+    "ai": "^5.0.294"
   },
   "devDependencies": {
     "ava": "^6.4.1",
